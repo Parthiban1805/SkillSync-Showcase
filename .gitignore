@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Builds
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
